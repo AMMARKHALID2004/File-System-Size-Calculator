@@ -34,7 +34,7 @@ file-size-calculator/
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/AMMARKHALID2004/file-size-calculator.git
+git clone https://github.com/AMMARKHALID2004/File-System-Size-Calculator.git
 cd file-size-calculator
 ```
 
