@@ -8,7 +8,7 @@ def main():
     print("Welcome to the File System Size Calculator ")
     while True:
         try:
-            user_input = input("""                            1. List all the files and folders in your directory:
+            user_input = input("""                                1. List all the files and folders in your directory:
                                 2. Get the size of a specific file:
                                 3. Get the size of a full folder:
                                 4. Exit: """)
